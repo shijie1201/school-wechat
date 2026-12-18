@@ -3,23 +3,37 @@ page {
   --td-brand-color-light: #eaf5f0;
   --td-bg-color-page: #f4f6f8;
   --td-font-gray-1: #172b4d;
+  /* 文字排版层级：沿用现有字体栈，统一字号与行高。 */
+  --ff-base: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --fs-display: 44rpx;
+  --fs-heading: 32rpx;
+  --fs-title: 30rpx;
+  --fs-body: 28rpx;
+  --fs-label: 26rpx;
+  --fs-caption: 24rpx;
+  --fs-value: 44rpx;
+  --fs-metric: 56rpx;
+  --lh-heading: 1.4;
+  --lh-body: 1.6;
+  --lh-caption: 1.5;
   background: #f4f6f8;
   color: #172b4d;
-  font-size: 30rpx;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: var(--fs-title);
+  font-family: var(--ff-base);
+  line-height: var(--lh-body);
 }
 .page { padding: 32rpx; padding-bottom: calc(152rpx + env(safe-area-inset-bottom)); }
-.preview { color: #576779; font-size: 24rpx; line-height: 1.6; margin-bottom: 24rpx; }
+.preview { color: #576779; font-size: var(--fs-caption); line-height: var(--lh-body); margin-bottom: 24rpx; }
 .card { padding: 32rpx; background: #fff; border-radius: 20rpx; margin-bottom: 24rpx; }
-.card-title { font-size: 34rpx; font-weight: 600; margin-bottom: 16rpx; line-height: 1.5; }
-.muted { color: #576779; font-size: 28rpx; line-height: 1.7; }
-.label { color: #576779; font-size: 26rpx; margin-bottom: 12rpx; }
-.value { font-size: 58rpx; font-weight: 600; line-height: 1.3; }
+.card-title { font-size: var(--fs-heading); font-weight: 600; line-height: var(--lh-heading); margin-bottom: 16rpx; }
+.muted { color: #576779; font-size: var(--fs-body); line-height: var(--lh-body); }
+.label { color: #576779; font-size: var(--fs-label); line-height: var(--lh-body); margin-bottom: 12rpx; }
+.value { font-size: var(--fs-metric); font-weight: 600; line-height: 1.3; }
 .row { display: flex; justify-content: space-between; align-items: center; gap: 16rpx; margin-bottom: 20rpx; }
-.section { font-size: 32rpx; font-weight: 600; margin: 32rpx 0 20rpx; }
+.section { font-size: var(--fs-heading); font-weight: 600; line-height: var(--lh-heading); margin: 32rpx 0 20rpx; }
 .actions { margin-top: 24rpx; display: flex; flex-direction: column; gap: 20rpx; }
 .list { border-radius: 20rpx; overflow: hidden; margin-bottom: 24rpx; }
-.notice { border-left: 6rpx solid #168676; padding-left: 20rpx; color: #44566c; font-size: 28rpx; line-height: 1.8; margin: 28rpx 0; }
+.notice { border-left: 6rpx solid #168676; padding-left: 20rpx; color: #44566c; font-size: var(--fs-body); line-height: var(--lh-body); margin: 28rpx 0; }
 .score { color: #168676; }
 
 /* 刷新时只旋转原图标，避免按钮同时显示图标和额外 loading。 */
